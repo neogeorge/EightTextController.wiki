@@ -567,7 +567,7 @@ namespace EightTextMVC.Controllers
             model.LabelE4 = GetMonthD(model);
             model.LabelE3 = GetMonthT(model.LabelE1, model.LabelE4);
 
-            if (model.LabelE4 == "丑" || (model.ddlMonth == "1" && model.LabelE4 == "子"))
+            if (model.LabelE4 == "丑" || (model.ddlMonth == "01" && model.LabelE4 == "子"))
             {
                 int iS2 = iS - 1;
                 tStr = iS2.ToString().Substring(iS2.ToString().Length - 1, 1);
@@ -578,7 +578,7 @@ namespace EightTextMVC.Controllers
                 model.LabelE3 = GetMonthT(model.LabelE1, model.LabelE4);
             }
 
-            string tDayStr = string.Empty, dDayStr = string.Empty;
+            string tDayStr = string.Empty, dDayStr = string.Empty, tenGodStr = string.Empty;
             GetDay(iS.ToString(), model.ddlMonth, model.ddlDay, ref tDayStr, ref dDayStr);
             model.LabelE5 = tDayStr;
             model.LabelE6 = dDayStr;
