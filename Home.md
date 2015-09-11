@@ -393,6 +393,7 @@ namespace EightTextMVC.Controllers
             public string LabelEightDoor6 { get; set; }
             public string LabelEightDoor7 { get; set; }
             public string LabelEightDoor8 { get; set; }
+            public string LabelEightDoor9 { get; set; }
             public string LabelNinePalace1 { get; set; }
             public string LabelNinePalace2 { get; set; }
             public string LabelNinePalace3 { get; set; }
@@ -8152,52 +8153,4 @@ namespace EightTextMVC.Controllers
                 tRadomStr = "7,6,1,8,3,4,9,2";
             else if (model.LabelFuFirst == model.LabelDPlate8)
                 tRadomStr = "8,3,4,9,2,7,6,1";
-            else if (model.LabelFuFirst == model.LabelDPlate9)
-                tRadomStr = "9,2,7,6,1,8,3,4";
-        }
-
-        /// <summary>
-        /// 取得奇遁八門文字
-        /// </summary>
-        /// <param name="num">八門宮數</param>
-        /// <returns></returns>
-        private string GetEightDoorText(int num)
-        {
-            string result = string.Empty;
-
-            switch(num)
-            {
-                case 1:
-                    result = "休";
-                    break;
-                case 2:
-                    result = "死";
-                    break;
-                case 3:
-                    result = "傷";
-                    break;
-                case 4:
-                    result = "杜";
-                    break;
-                case 5:
-                    result = "中<br/>宮";
-                    break;
-                case 6:
-                    result = "開";
-                    break;
-                case 7:
-                    result = "驚";
-                    break;
-                case 8:
-                    result = "生";
-                    break;
-            }
-
-            return result;
-        }
-
-        #endregion
-
-        #endregion
-    }
-}
+            else if (model.LabelFuFi
