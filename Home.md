@@ -259,11 +259,11 @@ namespace FL.Fontend.Controllers
                     bRunMonth = true;
             }
 
-            if (month == "4" || month == "6" || month == "9" || month == "11")
+            if (month == "04" || month == "06" || month == "09" || month == "11")
             {
                 iRunNum = 30;
             }
-            else if (month == "2")
+            else if (month == "02")
             {
                 if (bRunMonth)
                     iRunNum = 29;
